@@ -1,6 +1,6 @@
 # Sternensammler · What’s new?
 
-[Deutsch](README.md)
+[Deutsch](README.md) · [All versions](https://github.com/BergDerErste/sternensammler-updates/releases)
 
 ## 1.13.1 · 30 October 2026
 
